@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0827-making-a-large-island](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0827-making-a-large-island) |
 | [0877-stone-game](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0904-fruit-into-baskets) |
+| [0909-snakes-and-ladders](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0909-snakes-and-ladders) |
 | [0931-minimum-falling-path-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0931-minimum-falling-path-sum) |
 | [1020-number-of-enclaves](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0787-cheapest-flights-within-k-stops](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0827-making-a-large-island) |
+| [0909-snakes-and-ladders](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0909-snakes-and-ladders) |
 | [1020-number-of-enclaves](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0733-flood-fill](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0827-making-a-large-island) |
+| [0909-snakes-and-ladders](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0909-snakes-and-ladders) |
 | [0931-minimum-falling-path-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0931-minimum-falling-path-sum) |
 | [1020-number-of-enclaves](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1091-shortest-path-in-binary-matrix) |
