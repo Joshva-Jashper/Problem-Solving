@@ -471,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1927-sum-game) |
+| [2119-a-number-after-a-double-reversal](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2119-a-number-after-a-double-reversal) |
 | [2413-smallest-even-multiple](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2413-smallest-even-multiple) |
 | [2544-alternating-digit-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2652-sum-multiples) |
