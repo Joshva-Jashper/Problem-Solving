@@ -472,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1872-stone-game-viii](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1927-sum-game) |
 | [2413-smallest-even-multiple](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2413-smallest-even-multiple) |
+| [2544-alternating-digit-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2652-sum-multiples) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/3345-smallest-divisible-digit-product-i) |
