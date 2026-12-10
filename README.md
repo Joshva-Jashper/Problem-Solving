@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2073-time-needed-to-buy-tickets](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/2073-time-needed-to-buy-tickets) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2097-valid-arrangement-of-pairs) |
+| [2195-append-k-integers-with-minimal-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [2256-minimum-average-difference](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2301-match-substring-after-replacement) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1859-sorting-the-sentence](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/1859-sorting-the-sentence) |
+| [2195-append-k-integers-with-minimal-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2706-buy-two-chocolates](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2706-buy-two-chocolates) |
@@ -350,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1927-sum-game](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1927-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2195-append-k-integers-with-minimal-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2706-buy-two-chocolates](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2706-buy-two-chocolates) |
@@ -487,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1872-stone-game-viii](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1927-sum-game) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2119-a-number-after-a-double-reversal) |
+| [2195-append-k-integers-with-minimal-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [2413-smallest-even-multiple](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2413-smallest-even-multiple) |
 | [2544-alternating-digit-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2652-sum-multiples) |
