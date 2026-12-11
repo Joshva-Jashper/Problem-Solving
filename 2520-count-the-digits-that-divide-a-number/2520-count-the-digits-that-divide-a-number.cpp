@@ -2,15 +2,13 @@ class Solution {
 public:
     int countDigits(int num) {
         int cnt = 0;
-        string str = to_string(num);
-
-        for (auto it: str)
+        int temp = num;
+        while (temp > 0)
         {
-            int n = it-'0';
-            if (num%n==0)
-            {
+            int d = temp%10;
+            if (num%d==0)
                 cnt++;
-            }
+            temp/=10;    
         }
         return cnt;
     }
