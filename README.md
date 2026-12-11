@@ -498,6 +498,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2119-a-number-after-a-double-reversal](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2119-a-number-after-a-double-reversal) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [2413-smallest-even-multiple](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2413-smallest-even-multiple) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2544-alternating-digit-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2652-sum-multiples) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
