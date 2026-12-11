@@ -314,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3331-find-subtree-sizes-after-changes](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3983-subsequence-after-one-replacement) |
 ## Graph Theory
 |  |
 | ------- |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0844-backspace-string-compare](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0844-backspace-string-compare) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
