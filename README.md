@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2073-time-needed-to-buy-tickets](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/2073-time-needed-to-buy-tickets) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2104-sum-of-subarray-ranges) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [2256-minimum-average-difference](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2295-replace-elements-in-an-array) |
@@ -469,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0844-backspace-string-compare](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0856-score-of-parentheses) |
 | [1598-crawler-log-folder](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/1598-crawler-log-folder) |
+| [2104-sum-of-subarray-ranges](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2104-sum-of-subarray-ranges) |
 | [2390-removing-stars-from-a-string](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
@@ -665,4 +667,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/1859-sorting-the-sentence) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
