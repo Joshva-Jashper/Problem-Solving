@@ -506,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0412-fizz-buzz) |
 | [0486-predict-the-winner](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0877-stone-game) |
@@ -681,4 +682,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
