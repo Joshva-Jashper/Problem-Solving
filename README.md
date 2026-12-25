@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0207-course-schedule](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0743-network-delay-time) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0210-course-schedule-ii](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0210-course-schedule-ii) |
 | [0542-01-matrix](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0743-network-delay-time) |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0137-single-number-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0672-bulb-switcher-ii) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -509,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0319-bulb-switcher](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0412-fizz-buzz) |
 | [0486-predict-the-winner](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
