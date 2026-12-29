@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3364-minimum-positive-sum-subarray) |
+| [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3483-unique-3-digit-even-numbers) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3483-unique-3-digit-even-numbers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
