@@ -465,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0069-sqrtx](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0278-first-bad-version) |
 | [0778-swim-in-rising-water](https://github.com/joshvajaspher6-dotcom/Problem-Solving/tree/master/0778-swim-in-rising-water) |
 | [1201-ugly-number-iii](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -712,4 +713,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Joshva-Jashper/Problem-Solving/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
